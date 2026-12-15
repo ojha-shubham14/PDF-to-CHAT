@@ -1,5 +1,8 @@
+
 db/
+venv/
 __pycache__/
+*.pyc
 *.pdf
 .DS_Store
 .idea/
