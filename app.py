@@ -4,7 +4,7 @@ import streamlit as st
 from rag import answer, format_sources, get_collection, retrieve
 
 st.set_page_config(page_title="PDF Chatbot", page_icon="📄")
-st.title("📄 Chat with your PDF")
+st.title("📄 Chat with your PDF - (1AY24CS201)")
 st.caption("Runs 100% locally: llama3.2 + nomic-embed-text via Ollama, Chroma for vectors.")
 
 pdf = st.file_uploader("Upload a PDF", type="pdf")
